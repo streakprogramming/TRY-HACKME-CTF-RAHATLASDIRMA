@@ -1,0 +1,14 @@
+{
+  "name": "try-hackme-ctf-rahatlasdirma",
+  "version": "1.0.0",
+  "description": "Minimal Electron splash screen for TRY HACKME CTF RAHATLASDIRMA.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^29.1.0"
+  }
+}
